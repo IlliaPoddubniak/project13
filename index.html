@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <div class="form-side">
+
+    <div class="tabs">
+      <input type="radio" name="tab" id="login-tab" checked>
+      <input type="radio" name="tab" id="register-tab">
+
+      <div class="tab-labels">
+        <label for="login-tab">Login</label>
+        <label for="register-tab">Register</label>
+        <span class="slider"></span>
+      </div>
+
+      <div class="form login-form">
+        <h2>Login</h2>
+
+        <input type="email" placeholder="E-mail">
+        <input type="password" placeholder="Password">
+
+        <div class="options">
+          <label class="checkbox">
+            <input type="checkbox">
+            <span></span>
+            Remember Me
+          </label>
+
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button>Login</button>
+
+        <p class="switch">
+          Don’t have an account?
+          <label for="register-tab">Register</label>
+        </p>
+      </div>
+
+      <div class="form register-form">
+        <h2>Register</h2>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="E-mail">
+        <input type="password" placeholder="Password">
+
+        <button>Register</button>
+
+        <p class="switch">
+          Already have an account?
+          <label for="login-tab">Login</label>
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
